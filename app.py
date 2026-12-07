@@ -642,7 +642,7 @@ def fig_evolution(s: pd.Series):
     if len(s) >= 5:
         ma = s.rolling(4, min_periods=4).mean()
         fig.add_trace(go.Scatter(
-            x=ma.index, y=ma.values, name="Tendance lissée (moyenne sur 4 semaines)", mode="lines",
+            x=ma.index, y=ma.values, name="Tendance (moyenne sur 3 semaines)", mode="lines",
             line=dict(color=P["gold"], width=3, dash="dash"),
             hovertemplate="Moyenne 4 sem. : <b>%{y:.1f}</b> cas<extra></extra>"))
     pic = int(s.max())
